@@ -1,0 +1,31 @@
+[
+  { "s": "BTC-USD",  "n": "Bitcoin",  "g": "Crypto" },
+  { "s": "ETH-USD",  "n": "Ethereum", "g": "Crypto" },
+  { "s": "SOL-USD",  "n": "Solana",   "g": "Crypto" },
+  { "s": "BNB-USD",  "n": "BNB",      "g": "Crypto" },
+  { "s": "XRP-USD",  "n": "XRP",      "g": "Crypto" },
+  { "s": "DOGE-USD", "n": "Dogecoin", "g": "Crypto" },
+  { "s": "ADA-USD",  "n": "Cardano",  "g": "Crypto" },
+  { "s": "AVAX-USD", "n": "Avalanche","g": "Crypto" },
+  { "s": "LINK-USD", "n": "Chainlink","g": "Crypto" },
+
+  { "s": "GC=F", "n": "Vàng (GC)",        "g": "Hàng hóa" },
+  { "s": "SI=F", "n": "Bạc (SI)",         "g": "Hàng hóa" },
+  { "s": "CL=F", "n": "Dầu WTI (CL)",     "g": "Hàng hóa" },
+  { "s": "BZ=F", "n": "Dầu Brent (BZ)",   "g": "Hàng hóa" },
+  { "s": "NG=F", "n": "Khí tự nhiên (NG)","g": "Hàng hóa" },
+  { "s": "HG=F", "n": "Đồng (HG)",        "g": "Hàng hóa" },
+
+  { "s": "ES=F",  "n": "S&P 500 (ES)",   "g": "Chỉ số Mỹ" },
+  { "s": "NQ=F",  "n": "Nasdaq 100 (NQ)","g": "Chỉ số Mỹ" },
+  { "s": "YM=F",  "n": "Dow Jones (YM)", "g": "Chỉ số Mỹ" },
+  { "s": "RTY=F", "n": "Russell 2000 (RTY)", "g": "Chỉ số Mỹ" },
+
+  { "s": "NVDA", "n": "NVIDIA",    "g": "Cổ phiếu Mỹ" },
+  { "s": "TSLA", "n": "Tesla",     "g": "Cổ phiếu Mỹ" },
+  { "s": "AAPL", "n": "Apple",     "g": "Cổ phiếu Mỹ" },
+  { "s": "MSFT", "n": "Microsoft", "g": "Cổ phiếu Mỹ" },
+  { "s": "AMZN", "n": "Amazon",    "g": "Cổ phiếu Mỹ" },
+  { "s": "META", "n": "Meta",      "g": "Cổ phiếu Mỹ" },
+  { "s": "GOOGL","n": "Alphabet",  "g": "Cổ phiếu Mỹ" }
+]
